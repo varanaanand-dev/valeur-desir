@@ -1,0 +1,73 @@
+{
+  "signal": "price_power",
+  "definition": "Can the house raise prices and still grow? Compares the latest price move with organic sales growth of its core business over the same period.",
+  "as_of": "2026-11-16",
+  "method_v1": "Option A (chosen by Vani): price power = organic sales growth of each house's core business, min-max scaled so the strongest house scores 100 and the weakest 0. Price-increase size is recorded for context only, because it isn't available for all five houses.",
+  "houses": {
+    "hermes": {
+      "brand": "Hermès",
+      "price_move_pct": "+6.3% to +8.9% (US Birkin/Kelly, Jan 2026)",
+      "core_growth": "Leather Goods & Saddlery +10.2% at constant FX, first 9 months 2026; Q3 +10.8%",
+      "read": "Raised prices and still grew double digits: strongest price power",
+      "sources": [
+        "https://www.sothebys.com/en/articles/higher-hermes-bag-prices-in-2026-what-you-need-to-know",
+        "https://www.ideal-investisseur.fr/en/stock-news/hermes-growth-slowed-to-4-3-in-third-quarter-leather-goods-advance-by-10-8/27708.html"
+      ],
+      "ticker": "RMS.PA",
+      "core_growth_pct": 10.2,
+      "period": "Leather Goods & Saddlery, Jan–Sep 2026"
+    },
+    "cartier": {
+      "brand": "Cartier (Richemont)",
+      "price_move_pct": "'Measured' increases on jewellery (gold prices, currency)",
+      "core_growth": "Jewellery Maisons +14% at constant FX, FY ended March 2026",
+      "read": "Raised prices and grew strongly: very strong price power",
+      "sources": [
+        "https://gjepc.org/solitaire/richemonts-jewellery-brands-deliver-e16-5-billion-in-sales-in-fy2026/",
+        "https://nationaljeweler.com/articles/14992-richemont-s-jewelry-brands-lead-the-charge-in-q4"
+      ],
+      "ticker": "CFR.SW",
+      "core_growth_pct": 14.0,
+      "period": "Richemont Jewellery Maisons, Apr 2025–Mar 2026"
+    },
+    "prada": {
+      "brand": "Prada Group",
+      "price_move_pct": "No headline increase found; growth driven by full-price selling",
+      "core_growth": "Q1 2026 retail +10% at constant FX but +1% organic; Prada brand +0.4%",
+      "read": "Holds full price, little organic growth: moderate",
+      "sources": [
+        "https://www.pradagroup.com/en/news-media/news-section/26-04-30-pradagroup-q1-2026-revenue.html",
+        "https://finance.yahoo.com/markets/stocks/articles/prada-group-q1-2026-earnings-124706699.html"
+      ],
+      "ticker": "1913.HK",
+      "core_growth_pct": 1.0,
+      "period": "Prada Group retail, organic, Jan–Mar 2026"
+    },
+    "louis_vuitton": {
+      "brand": "Louis Vuitton (LVMH)",
+      "price_move_pct": "+2.1% to +5.7% (US handbags, May 27 2026)",
+      "core_growth": "LVMH Fashion & Leather Goods -2% organic, first 9 months 2026; Q3 -5%",
+      "read": "Raised prices but sales slipped: weakening",
+      "sources": [
+        "https://www.fashionphile.com/blogs/academy/haute-of-the-press-2026-louis-vuitton-price-increase",
+        "https://www.lvmh.com/en/publications/continued-growth-in-the-third-quarter-of-2026"
+      ],
+      "ticker": "MC.PA",
+      "core_growth_pct": -2.0,
+      "period": "LVMH Fashion & Leather Goods, organic, Jan–Sep 2026"
+    },
+    "gucci": {
+      "brand": "Gucci (Kering)",
+      "price_move_pct": "Cuts of ~30% on some items (summer 2026)",
+      "core_growth": "Gucci -22% in 2025; -8% comparable in Q1 2026; -6% in Q3 2026",
+      "read": "Cut prices and sales still fell: weakest price power",
+      "sources": [
+        "https://www.nssmag.com/en/fashion/46529/is-gucci-really-lowering-its-prices",
+        "https://theedgemalaysia.com/node/823006"
+      ],
+      "ticker": "KER.PA",
+      "core_growth_pct": -6.0,
+      "period": "Gucci, comparable, Jul–Sep 2026"
+    }
+  }
+}

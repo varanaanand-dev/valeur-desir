@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "built": "2026-11-30",
+  "research_as_of": "2026-11-16",
+  "method": "Option A (chosen by Vani): price power = organic sales growth of each house's core business, min-max scaled so the strongest house scores 100 and the weakest 0. Price-increase size is recorded for context only, because it isn't available for all five houses.",
+  "weights": {
+    "price_power": 1
+  },
+  "scores": {
+    "RMS.PA": {
+      "brand": "Hermès",
+      "score": 81,
+      "price_power": 81,
+      "core_growth_pct": 10.2,
+      "period": "Leather Goods & Saddlery, Jan–Sep 2026"
+    },
+    "CFR.SW": {
+      "brand": "Cartier (Richemont)",
+      "score": 100,
+      "price_power": 100,
+      "core_growth_pct": 14,
+      "period": "Richemont Jewellery Maisons, Apr 2025–Mar 2026"
+    },
+    "1913.HK": {
+      "brand": "Prada Group",
+      "score": 35,
+      "price_power": 35,
+      "core_growth_pct": 1,
+      "period": "Prada Group retail, organic, Jan–Mar 2026"
+    },
+    "MC.PA": {
+      "brand": "Louis Vuitton (LVMH)",
+      "score": 20,
+      "price_power": 20,
+      "core_growth_pct": -2,
+      "period": "LVMH Fashion & Leather Goods, organic, Jan–Sep 2026"
+    },
+    "KER.PA": {
+      "brand": "Gucci (Kering)",
+      "score": 0,
+      "price_power": 0,
+      "core_growth_pct": -6,
+      "period": "Gucci, comparable, Jul–Sep 2026"
+    }
+  }
+}

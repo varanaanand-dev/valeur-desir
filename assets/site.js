@@ -83,3 +83,16 @@ fetch('data/prices.json', { cache: 'no-store' })
     }
   })
   .catch(() => {});
+
+// Désir Score: read the scores the build-score script saved, and write each
+// one into its circle on the page (any element with data-score="TICKER").
+fetch('data/desir-score.json', { cache: 'no-store' })
+  .then((r) => (r.ok ? r.json() : null))
+  .then((data) => {
+    if (!data || !data.scores) return;
+    document.querySelectorAll('[data-score]').forEach((el) => {
+      const s = data.scores[el.dataset.score];
+      if (s) el.textContent = s.score;
+    });
+  })
+  .catch(() => {});
