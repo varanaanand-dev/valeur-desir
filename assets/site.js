@@ -94,5 +94,15 @@ fetch('data/desir-score.json', { cache: 'no-store' })
       const s = data.scores[el.dataset.score];
       if (s) el.textContent = s.score;
     });
+    // The bar under "Price power": its width is the score, as a percentage.
+    document.querySelectorAll('[data-score-bar]').forEach((el) => {
+      const s = data.scores[el.dataset.scoreBar];
+      if (s) el.style.width = s.score + '%';
+    });
+    // The growth figure and its period, e.g. "+10.2% (Leather Goods & Saddlery, Jan–Sep 2026)".
+    document.querySelectorAll('[data-growth]').forEach((el) => {
+      const s = data.scores[el.dataset.growth];
+      if (s) el.textContent = fmtPct(s.core_growth_pct) + ' (' + s.period + ')';
+    });
   })
   .catch(() => {});
